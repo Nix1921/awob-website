@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  --color-bamboo-50: #f4f7f4;
+  --color-bamboo-100: #e3ebe3;
+  --color-bamboo-200: #c7d9c7;
+  --color-bamboo-300: #9ebf9e;
+  --color-bamboo-400: #749e74;
+  --color-bamboo-500: #548254;
+  --color-bamboo-600: #406640;
+  --color-bamboo-700: #355235;
+  --color-bamboo-800: #2c422c;
+  --color-bamboo-900: #253625;
+
+  --color-earth-50: #fbfaf9;
+  --color-earth-100: #f5f4f0;
+  --color-earth-200: #e8e5dc;
+  --color-earth-300: #d5cfc0;
+  --color-earth-400: #beb49f;
+  --color-earth-500: #a99b80;
+  --color-earth-600: #928166;
+  --color-earth-700: #7a6a55;
+  --color-earth-800: #655848;
+  --color-earth-900: #53493d;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-earth-50);
+  color: var(--color-bamboo-900);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6, .font-serif {
+  font-family: var(--font-serif);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
